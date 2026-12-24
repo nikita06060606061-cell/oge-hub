@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "ОГЭ HUB",
+    "slug": "oge-hub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.ogehub.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.ogehub.app"
+    }
+  }
+}
